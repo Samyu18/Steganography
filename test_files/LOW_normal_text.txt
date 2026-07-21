@@ -1,0 +1,4 @@
+This is a completely normal text file.
+It contains no hidden content whatsoever.
+All characters are standard ASCII printable text.
+No zero-width characters, no unusual Unicode.
